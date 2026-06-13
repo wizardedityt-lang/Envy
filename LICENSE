@@ -410,4 +410,4 @@ UIS.InputBegan:Connect(function(inp, gp)
     end
 end)
 
-print("[Envy Auto Bat Desync] Loaded!")
+print("[Nebula Anti Bat Desync] Loaded!")
